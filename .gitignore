@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.log
+
+# Raw competitor data (not to be redistributed)
+scripts/events_raw.json
+scripts/talents_raw.json
+scripts/age_raw.json
+scripts/events_subset.json
+scripts/talents_subset.json
+
+# Intermediate transform files
+scripts/chunk_*.json
+scripts/filler_events.json
+scripts/filler_done.json
+scripts/important_events.json
+scripts/test_*.json
+scripts/events_transformed*.json
+scripts/*.progress
+
+# Test scripts
+scripts/test_game.mjs
+scripts/transform_events.js
+scripts/run_all.js
+scripts/extract_subset.js

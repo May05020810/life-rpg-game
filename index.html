@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>人生重开模拟器</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="screen start-screen"></div>
+    <div class="screen game-screen">
+      <div class="game-header">
+        <div class="age-display">🎂 0岁</div>
+        <div class="yuan-display">💰 0 缘</div>
+      </div>
+      <div class="stats-bar"></div>
+      <div class="event-log"></div>
+    </div>
+    <div class="screen death-screen result-screen"></div>
+    <div class="screen end-screen result-screen"></div>
+    <div class="branch-overlay">
+      <div class="branch-panel"></div>
+    </div>
+  </div>
+  <script type="module" src="src/index.js"></script>
+</body>
+</html>

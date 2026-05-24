@@ -1,0 +1,252 @@
+{
+ "101": {
+  "name": "第一世",
+  "description": "完成第一次人生",
+  "condition": "TMS>=1"
+ },
+ "102": {
+  "name": "再来一次",
+  "description": "重开10次",
+  "condition": "TMS>=10",
+  "grade": 1
+ },
+ "103": {
+  "name": "老玩家",
+  "description": "重开50次",
+  "condition": "TMS>=50",
+  "grade": 2
+ },
+ "104": {
+  "name": "执念",
+  "description": "重开100次",
+  "condition": "TMS>=100",
+  "grade": 3
+ },
+ "105": {
+  "name": "成年了",
+  "description": "活到18岁",
+  "condition": "HAGE>=18"
+ },
+ "106": {
+  "name": "而立之年",
+  "description": "活到30岁",
+  "condition": "HAGE>=30"
+ },
+ "107": {
+  "name": "不惑",
+  "description": "活到40岁",
+  "condition": "HAGE>=40",
+  "grade": 1
+ },
+ "108": {
+  "name": "知天命",
+  "description": "活到50岁",
+  "condition": "HAGE>=50",
+  "grade": 1
+ },
+ "109": {
+  "name": "花甲",
+  "description": "活到60岁",
+  "condition": "HAGE>=60",
+  "grade": 1
+ },
+ "110": {
+  "name": "古稀",
+  "description": "活到70岁",
+  "condition": "HAGE>=70",
+  "grade": 2
+ },
+ "111": {
+  "name": "长寿",
+  "description": "活到80岁",
+  "condition": "HAGE>=80",
+  "grade": 2
+ },
+ "112": {
+  "name": "高颜值",
+  "description": "颜值最高达到8",
+  "condition": "HCHR>=8"
+ },
+ "113": {
+  "name": "倾城",
+  "description": "颜值最高达到10",
+  "condition": "HCHR>=10",
+  "grade": 1
+ },
+ "114": {
+  "name": "学霸",
+  "description": "智力最高达到8",
+  "condition": "HINT>=8"
+ },
+ "115": {
+  "name": "天才",
+  "description": "智力最高达到10",
+  "condition": "HINT>=10",
+  "grade": 1
+ },
+ "116": {
+  "name": "强壮",
+  "description": "体质最高达到8",
+  "condition": "HSTR>=8"
+ },
+ "117": {
+  "name": "超人",
+  "description": "体质最高达到10",
+  "condition": "HSTR>=10",
+  "grade": 1
+ },
+ "118": {
+  "name": "小资",
+  "description": "家境最高达到8",
+  "condition": "HMNY>=8"
+ },
+ "119": {
+  "name": "富豪",
+  "description": "家境最高达到10",
+  "condition": "HMNY>=10",
+  "grade": 1
+ },
+ "120": {
+  "name": "乐观",
+  "description": "快乐最高达到8",
+  "condition": "HSPR>=8"
+ },
+ "121": {
+  "name": "无忧",
+  "description": "快乐最高达到10",
+  "condition": "HSPR>=10",
+  "grade": 1
+ },
+ "122": {
+  "name": "人间值得",
+  "description": "总评达到100",
+  "condition": "SUM>=100",
+  "grade": 1
+ },
+ "123": {
+  "name": "人生赢家",
+  "description": "总评达到200",
+  "condition": "SUM>=200",
+  "grade": 2
+ },
+ "124": {
+  "name": "天选之人",
+  "description": "总评达到300",
+  "condition": "SUM>=300",
+  "grade": 3
+ },
+ "125": {
+  "name": "过劳",
+  "description": "死于过劳",
+  "condition": "EVT?[16001]"
+ },
+ "126": {
+  "name": "抑郁",
+  "description": "死于抑郁症",
+  "condition": "EVT?[16002]",
+  "grade": 1
+ },
+ "127": {
+  "name": "破产",
+  "description": "死于破产",
+  "condition": "EVT?[16003]"
+ },
+ "128": {
+  "name": "孤独",
+  "description": "死于孤独",
+  "condition": "EVT?[16004]",
+  "grade": 1
+ },
+ "129": {
+  "name": "社畜",
+  "description": "经历996工作",
+  "condition": "EVT?[13010]"
+ },
+ "130": {
+  "name": "上岸",
+  "description": "考上公务员",
+  "condition": "EVT?[12020]"
+ },
+ "131": {
+  "name": "打工人",
+  "description": "经历第一份工作",
+  "condition": "EVT?[12010]"
+ },
+ "132": {
+  "name": "房奴",
+  "description": "买过房",
+  "condition": "EVT?[13030]"
+ },
+ "133": {
+  "name": "大学生",
+  "description": "上过大学",
+  "condition": "EVT?[12001]"
+ },
+ "134": {
+  "name": "研究生",
+  "description": "读过研究生",
+  "condition": "EVT?[12040]"
+ },
+ "135": {
+  "name": "创业者",
+  "description": "创过业",
+  "condition": "EVT?[13050]"
+ },
+ "136": {
+  "name": "已婚",
+  "description": "结过婚",
+  "condition": "EVT?[13020]"
+ },
+ "137": {
+  "name": "为人父母",
+  "description": "有了孩子",
+  "condition": "EVT?[13025]"
+ },
+ "138": {
+  "name": "经历者",
+  "description": "经历过裁员",
+  "condition": "EVT?[13060]"
+ },
+ "139": {
+  "name": "幸运儿",
+  "description": "触发一个稀有事件",
+  "condition": "EVT?[17001]",
+  "grade": 2
+ },
+ "140": {
+  "name": "分享者",
+  "description": "分享过一次人生",
+  "condition": "EVT?[99999]",
+  "grade": 1
+ },
+ "141": {
+  "name": "收集者",
+  "description": "解锁50个不同事件",
+  "condition": "CEVT>=50",
+  "grade": 1
+ },
+ "142": {
+  "name": "百事通",
+  "description": "解锁100个不同事件",
+  "condition": "CEVT>=100",
+  "grade": 2
+ },
+ "143": {
+  "name": "天赋党",
+  "description": "解锁30个不同天赋",
+  "condition": "CTLT>=30",
+  "grade": 1
+ },
+ "144": {
+  "name": "全收集",
+  "description": "解锁50个不同天赋",
+  "condition": "CTLT>=50",
+  "grade": 2
+ },
+ "145": {
+  "name": "打不死的小强",
+  "description": "分享复活一次",
+  "condition": "EVT?[99998]",
+  "grade": 2
+ }
+}
