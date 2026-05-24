@@ -292,7 +292,7 @@
   "description": "体质-10",
   "grade": 0,
   "effect": {
-   "STR": -10
+   "STR": -3
   }
  },
  "1034": {
@@ -1234,7 +1234,7 @@
   "description": "随机属性+8",
   "grade": 3,
   "effect": {
-   "RDM": 8
+   "RDM": 3
   }
  },
  "1142": {
@@ -1774,7 +1774,7 @@
   "grade": 1,
   "exclusive": 1,
   "effect": {
-   "SPR": 114509
+   "SPR": 2
   }
  },
  "2033": {
